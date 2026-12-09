@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Style Guide | Carlos Torres Espinoza – Technical Communication Portfolio</title>
+    <meta name="description" content="Four communication principles for writing about Computer Science research." />
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Space+Grotesk:wght@500;600;700&display=swap"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script>document.documentElement.classList.add("js");</script>
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">CT</span>
+          <span class="brand-text">
+            <span class="brand-name">Carlos Torres Espinoza</span>
+            <span class="brand-sub">ENGL 3342 Portfolio</span>
+          </span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="nav-toggle-icon" aria-hidden="true"></span>Menu
+        </button>
+        <nav id="site-nav" class="site-nav" aria-label="Main">
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="modules.html">Modules</a></li>
+            <li><a href="guide.html" aria-current="page">Style Guide</a></li>
+            <li><a href="bio.html">Bio</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <section class="page-head">
+        <div class="container">
+          <p class="eyebrow">Section C — Style &amp; Strategy Guide</p>
+          <h1>Communicating Computer Science Research</h1>
+          <p class="lede">
+            Research only moves forward when other people can understand,
+            check, and build on it. These four principles help beginners write
+            papers, READMEs, and summaries that readers can use.
+          </p>
+        </div>
+      </section>
+
+      <section class="section" aria-label="Principles">
+        <div class="container">
+          <ol class="principles">
+            <li class="principle">
+              <h2>Lead with the contribution</h2>
+              <p>
+                Reviewers skim the abstract, figures, and conclusion first. State
+                the problem and your main result in the first paragraph.
+              </p>
+              <p class="example">
+                <strong>Example</strong><br />
+                Write “Re-cueing prompts raised ordering accuracy from 52% to
+                78%” instead of “We study prompt structure.”
+              </p>
+            </li>
+            <li class="principle">
+              <h2>Make your work reproducible</h2>
+              <p>
+                Report the datasets, settings, hardware, and code another
+                researcher needs to repeat your experiments.
+              </p>
+              <p class="example">
+                <strong>Example</strong><br />
+                A project README lists the environment, the exact run command,
+                and the expected output.
+              </p>
+            </li>
+            <li class="principle">
+              <h2>Give numbers context</h2>
+              <p>
+                A result means little without a baseline. Include chance level,
+                sample size, and limitations so readers can judge it fairly.
+              </p>
+              <p class="example">
+                <strong>Example</strong><br />
+                Write “52.3% pairwise ordering (50% is chance),” not just
+                “52.3%.”
+              </p>
+            </li>
+            <li class="principle">
+              <h2>Adapt to each audience</h2>
+              <p>
+                The same finding needs different versions for reviewers, lab
+                mates, and the public. Define terms and use analogies for
+                general readers.
+              </p>
+              <p class="example">
+                <strong>Example</strong><br />
+                Describe a multi-robot planner as “robots that imagine their
+                neighbors' next moves.”
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <p class="footer-name">Carlos Torres Espinoza</p>
+          <p class="footer-note">
+            Digital portfolio for ENGL 3342 Technical Communication, The
+            University of Texas Rio Grande Valley, Fall 2026.
+          </p>
+        </div>
+        <ul class="footer-links" aria-label="Contact">
+          <li><a href="mailto:torresespinozacarlosdaniel@gmail.com">Email</a></li>
+          <li>
+            <a href="https://www.linkedin.com/in/carlosetorres18" target="_blank" rel="noopener noreferrer">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a>
+          </li>
+          <li>
+            <a href="https://github.com/carlostorres18" target="_blank" rel="noopener noreferrer">GitHub<span class="visually-hidden"> (opens in a new tab)</span></a>
+          </li>
+        </ul>
+      </div>
+      <div class="container">
+        <p class="copyright">© 2026 Carlos Torres Espinoza</p>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Home | Carlos Torres Espinoza – Technical Communication Portfolio</title>
+    <meta
+      name="description"
+      content="Carlos Torres Espinoza's digital portfolio for ENGL 3342 Technical Communication at UTRGV."
+    />
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Space+Grotesk:wght@500;600;700&display=swap"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+    <script>document.documentElement.classList.add("js");</script>
+    <script src="js/main.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="index.html">
+          <span class="brand-mark" aria-hidden="true">CT</span>
+          <span class="brand-text">
+            <span class="brand-name">Carlos Torres Espinoza</span>
+            <span class="brand-sub">ENGL 3342 Portfolio</span>
+          </span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+          <span class="nav-toggle-icon" aria-hidden="true"></span>Menu
+        </button>
+        <nav id="site-nav" class="site-nav" aria-label="Main">
+          <ul>
+            <li><a href="index.html" aria-current="page">Home</a></li>
+            <li><a href="modules.html">Modules</a></li>
+            <li><a href="guide.html">Style Guide</a></li>
+            <li><a href="bio.html">Bio</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="container hero-inner">
+          <div>
+            <p class="eyebrow">Digital Portfolio · Technical Communication</p>
+            <h1 id="hero-title">Carlos Torres Espinoza</h1>
+            <p class="lede">
+              Computer Science senior at UTRGV and undergraduate researcher in
+              AI/ML. This portfolio collects the documents I wrote in ENGL 3342
+              and what I learned about writing for real readers.
+            </p>
+            <ul class="hero-tags" aria-label="Interests">
+              <li>Multi-robot motion planning</li>
+              <li>Diffusion models</li>
+              <li>AI/ML research</li>
+            </ul>
+          </div>
+
+          <figure class="hero-figure">
+            <svg
+              class="animated"
+              viewBox="0 0 400 300"
+              role="img"
+              aria-labelledby="fig-title"
+            >
+              <title id="fig-title">
+                Illustration: four robots follow planned paths across a grid to
+                their goals without colliding.
+              </title>
+              <defs>
+                <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+                  <circle cx="1" cy="1" r="1" fill="rgba(255,255,255,0.14)" />
+                </pattern>
+                <path id="p1" d="M40 250 C 120 235, 170 120, 340 70" />
+                <path id="p2" d="M40 55 C 140 75, 220 215, 352 245" />
+                <path id="p3" d="M205 280 C 215 195, 125 140, 85 38" />
+                <path id="p4" d="M362 150 C 285 145, 235 60, 170 28" />
+              </defs>
+
+              <rect width="400" height="300" fill="url(#grid)" />
+
+              <!-- obstacles -->
+              <rect x="150" y="160" width="34" height="34" rx="6" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.18)" />
+              <rect x="255" y="95" width="26" height="46" rx="6" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.18)" />
+              <rect x="70" y="120" width="40" height="22" rx="6" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.18)" />
+
+              <!-- planned ("imagined") paths -->
+              <g fill="none" stroke-width="2" stroke-dasharray="4 6" stroke-linecap="round">
+                <use href="#p1" stroke="#f05023" opacity="0.55" />
+                <use href="#p2" stroke="#2bb3a3" opacity="0.55" />
+                <use href="#p3" stroke="#f2b134" opacity="0.55" />
+                <use href="#p4" stroke="#a99cf0" opacity="0.55" />
+              </g>
+
+              <!-- goals -->
+              <g fill="none" stroke-width="2">
+                <rect x="333" y="63" width="14" height="14" rx="3" stroke="#f05023" />
+                <rect x="345" y="238" width="14" height="14" rx="3" stroke="#2bb3a3" />
+                <rect x="78" y="31" width="14" height="14" rx="3" stroke="#f2b134" />
+                <rect x="163" y="21" width="14" height="14" rx="3" stroke="#a99cf0" />
+              </g>
+
+              <!-- robots -->
+              <g>
+                <circle r="9" fill="#f05023">
+                  <animateMotion dur="7s" repeatCount="indefinite" rotate="auto"><mpath href="#p1" /></animateMotion>
+                </circle>
+                <circle r="9" fill="#2bb3a3">
+                  <animateMotion dur="8.5s" repeatCount="indefinite"><mpath href="#p2" /></animateMotion>
+                </circle>
+                <circle r="9" fill="#f2b134">
+                  <animateMotion dur="6.5s" repeatCount="indefinite"><mpath href="#p3" /></animateMotion>
+                </circle>
+                <circle r="9" fill="#a99cf0">
+                  <animateMotion dur="7.8s" repeatCount="indefinite"><mpath href="#p4" /></animateMotion>
+                </circle>
+              </g>
+            </svg>
+            <figcaption>
+              Fig. 1 — Robots plan around obstacles and around each other's
+              predicted paths: the research problem I want to study in graduate
+              school.
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="welcome-title">
+        <div class="container two-col">
+          <div class="prose">
+            <p class="eyebrow">01 — Welcome</p>
+            <h2 id="welcome-title" class="section-title">Hello, and welcome</h2>
+            <p>
+              My name is Carlos Torres Espinoza, and I am in my final semester
+              of the B.S. in Computer Science at The University of Texas Rio
+              Grande Valley. In January 2027, I will begin the M.S. in Computer
+              Science at UTRGV, where I plan to continue research in artificial
+              intelligence and machine learning. I currently work as an
+              undergraduate research assistant in the Machine Intelligence Lab
+              and as a teaching assistant for Computer Networks. The research
+              topic that excites me most right now is multi-robot motion
+              planning: how a team of robots can reach their goals without
+              colliding, often with limited information about one another.
+            </p>
+            <p>
+              When this semester started, I thought technical communication
+              meant creating a document, submitting it, and calling it a day. I
+              saw writing as the step that came after the real work. Over the
+              past four modules, I learned that it takes much more thought.
+              Every document starts with questions about who will read it, what
+              they already know, and what they need to do next. Headings,
+              figures, word choice, and even where a warning sits on the page
+              all shape whether a reader understands the work.
+            </p>
+            <p>
+              This matters even more in research, where a result only counts if
+              others can understand it, check it, and build on it. Technical
+              communication also changed how I read research papers. Writing a
+              plain language summary pushed me to look at a paper from outside
+              the field and ask what a non-expert would need to follow it. Now I
+              notice how authors guide their readers, and I try to write my own
+              work with the same care.
+            </p>
+          </div>
+
+          <aside class="aside-card" aria-labelledby="facts-title">
+            <h2 id="facts-title">At a glance</h2>
+            <dl class="facts">
+              <div>
+                <dt>Major</dt>
+                <dd>B.S. Computer Science, UTRGV</dd>
+              </div>
+              <div>
+                <dt>Graduating</dt>
+                <dd>December 2026</dd>
+              </div>
+              <div>
+                <dt>Next step</dt>
+                <dd>M.S. Computer Science, January 2027</dd>
+              </div>
+              <div>
+                <dt>Research</dt>
+                <dd>Machine Intelligence Lab (MI@UTRGV)</dd>
+              </div>
+              <div>
+                <dt>Interests</dt>
+                <dd>AI/ML, robotics, motion planning</dd>
+              </div>
+            </dl>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="explore-title">
+        <div class="container">
+          <p class="eyebrow">02 — Explore</p>
+          <h2 id="explore-title" class="section-title">What's in this portfolio</h2>
+          <ul class="explore">
+            <li>
+              <a href="modules.html">
+                <strong>The Four Modules</strong>
+                <span>An email analysis, an instruction manual, a design report, and a plain language summary, each with a reflection.</span>
+              </a>
+            </li>
+            <li>
+              <a href="guide.html">
+                <strong>Style Guide</strong>
+                <span>Four communication principles for writing about Computer Science research.</span>
+              </a>
+            </li>
+            <li>
+              <a href="bio.html">
+                <strong>Professional Bio</strong>
+                <span>Where I am headed next, how I will use these skills, and how to contact me.</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>
+          <p class="footer-name">Carlos Torres Espinoza</p>
+          <p class="footer-note">
+            Digital portfolio for ENGL 3342 Technical Communication, The
+            University of Texas Rio Grande Valley, Fall 2026.
+          </p>
+        </div>
+        <ul class="footer-links" aria-label="Contact">
+          <li><a href="mailto:torresespinozacarlosdaniel@gmail.com">Email</a></li>
+          <li>
+            <a href="https://www.linkedin.com/in/carlosetorres18" target="_blank" rel="noopener noreferrer">LinkedIn<span class="visually-hidden"> (opens in a new tab)</span></a>
+          </li>
+          <li>
+            <a href="https://github.com/carlostorres18" target="_blank" rel="noopener noreferrer">GitHub<span class="visually-hidden"> (opens in a new tab)</span></a>
+          </li>
+        </ul>
+      </div>
+      <div class="container">
+        <p class="copyright">© 2026 Carlos Torres Espinoza</p>
+      </div>
+    </footer>
+  </body>
+</html>
